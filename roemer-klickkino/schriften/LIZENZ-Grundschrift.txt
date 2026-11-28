@@ -1,0 +1,20 @@
+Grundschrift
+Autor: Christian Urff
+Quelle: https://fontlibrary.org/en/font/grundschrift
+        http://www.lernsoftware-mathematik.de/
+Lizenz: Creative Commons Attribution 3.0 (CC BY 3.0)
+        https://creativecommons.org/licenses/by/3.0/
+
+CC BY 3.0 erlaubt ausdruecklich die kommerzielle Nutzung und die Bearbeitung,
+Bedingung ist die Namensnennung.
+
+Pflichtangabe im Quellenverzeichnis jedes Materials:
+  Schrift: Grundschrift von Christian Urff, lizenziert unter CC BY 3.0
+
+Eduki fuehrt genau diese Fassung in der Liste der zulaessigen Schriften
+(Hilfe-Artikel 360020724419, Stand 23.02.2026). Die andere, gleichnamige
+Grundschrift des Grundschulverbands steht dort mit einem x und ist
+ausschliesslich nicht kommerziell nutzbar. Nicht verwechseln.
+
+Enthaltene Schnitte hier: Regular, Bold, Light.
+Im Original zusaetzlich: Punkt und Kontur (fuer Nachspuruebungen).
